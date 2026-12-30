@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小小绘本 / Little Picture Books</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<style>
+*{box-sizing:border-box}
+body{position:relative;margin:0;min-height:100vh;background:#fff8e9;color:#105e59;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+header{text-align:center;padding:clamp(38px,7vh,84px) 0 clamp(28px,5vh,58px)}
+h1{margin:0;font-size:clamp(36px,5vw,52px);font-weight:900;letter-spacing:.09em;line-height:1.2}
+h1:before,h1:after{content:"✦";display:inline-block;vertical-align:middle;color:#bd3943;font-size:.45em;margin:0 .9em;transform:rotate(-12deg)}
+h1:after{transform:rotate(12deg)}
+header span{display:block;color:#ac3640;font:bold italic clamp(18px,2.2vw,24px) Georgia,serif;margin-top:6px}
+main{display:grid;width:min(1120px,88%);grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:36px 32px;margin:auto;padding-bottom:100px}
+.card{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px 8px;padding:12px 12px 20px;background:#fffef8;border-radius:26px;box-shadow:0 6px #ebdfc7,0 14px 28px #68482219;text-decoration:none;color:inherit}
+.card:only-child{width:min(100%,max(320px,51vh),480px);justify-self:center}
+.card:before{content:"";position:absolute;top:4px;right:11%;width:8%;height:14%;background:#b93040;clip-path:polygon(0 0,100% 0,100% 100%,50% 77%,0 100%);transform:rotate(2deg)}
+.card img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:17px}
+.card div{padding-left:10px;overflow-wrap:anywhere}
+strong{font-size:clamp(24px,3vw,30px);letter-spacing:.05em}
+.card span{display:block;margin-top:4px;font:18px Georgia,serif;color:#43675f}
+.card svg{width:44px;background:#b93040;border-radius:50%;margin-right:8px;fill:none;stroke:#fffef8;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.card:focus-visible{outline:4px solid #137873;outline-offset:6px}
+@media(hover:hover){.card:hover svg{background:#106e68}}
+.waves{position:absolute;bottom:0;left:0;width:100%;height:clamp(80px,18vh,210px);z-index:-1}
+</style>
+</head>
+<body>
+<svg class="waves" aria-hidden="true" viewBox="0 0 1000 150" preserveAspectRatio="none">
+<path fill="#bce6d9" d="M0 4Q70 -5 110 55Q200 28 250 102Q350 70 440 125H570Q630 78 740 95Q800 36 886 62Q936 0 1000 14V150H0Z"/>
+<path fill="#69c3b9" d="M0 47Q62 32 100 99Q177 61 253 132Q375 95 493 149Q600 114 700 131Q784 65 864 104Q942 33 1000 55V150H0Z"/>
+<path fill="#208e86" d="M0 97Q53 86 91 134Q155 106 225 150H755Q800 111 886 131Q954 79 1000 93V150H0Z"/>
+</svg>
+<header><h1>小小绘本</h1><span lang="en">Little Picture Books</span></header>
+<main>
+<a class="card" href="./cloud-bathhouse/index.html">
+  <img width="880" height="880" src="./cloud-bathhouse/cover.webp" alt="" loading="eager">
+  <div><strong>云朵澡堂</strong><span lang="en">The Cloud Bathhouse</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./ear-blanket/index.html">
+  <img width="880" height="880" src="./ear-blanket/cover.webp" alt="" loading="lazy">
+  <div><strong>耳朵被子</strong><span lang="en">The Ear Blanket</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./splashy-boots/index.html">
+  <img width="880" height="880" src="./splashy-boots/cover.webp" alt="" loading="lazy">
+  <div><strong>啪嗒啪嗒雨靴</strong><span lang="en">Splashy Boots</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./froggy-kisses/index.html">
+  <img width="880" height="880" src="./froggy-kisses/cover.webp" alt="" loading="lazy">
+  <div><strong>亲亲呱</strong><span lang="en">Froggy Kisses</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./rumbly-tummy/index.html">
+  <img width="880" height="880" src="./rumbly-tummy/cover.webp" alt="" loading="lazy">
+  <div><strong>咕噜咕噜肚子</strong><span lang="en">Rumbly Tummy</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./whose-tail/index.html">
+  <img width="880" height="880" src="./whose-tail/cover.webp" alt="" loading="lazy">
+  <div><strong>谁的尾巴</strong><span lang="en">Whose Tail?</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./elephants-whoosh/index.html">
+  <img width="880" height="880" src="./elephants-whoosh/cover.webp" alt="" loading="lazy">
+  <div><strong>长鼻子呼呼</strong><span lang="en">Elephant's Whoosh</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./stuck/index.html">
+  <img width="880" height="880" src="./stuck/cover.webp" alt="" loading="lazy">
+  <div><strong>粘住啦</strong><span lang="en">Stuck!</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./wibble-wobble/index.html">
+  <img width="880" height="880" src="./wibble-wobble/cover.webp" alt="" loading="lazy">
+  <div><strong>摇摇摆摆</strong><span lang="en">Wibble Wobble</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+<a class="card" href="./a-tiny-roar/index.html">
+  <img width="880" height="880" src="./a-tiny-roar/cover.webp" alt="" loading="lazy">
+  <div><strong>小小的啊呜</strong><span lang="en">A Tiny Roar</span></div>
+  <svg aria-hidden="true" viewBox="0 0 40 40"><path d="M11 20h18m-8-8 8 8-8 8"/></svg>
+</a>
+</main>
+</body>
+</html>
